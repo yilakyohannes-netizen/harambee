@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Economics National Exit Exam Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="password-gate">
+        <div class="gate-container">
+            <h2>HARAMBEE UNIVERSITY</h2>
+            <h3>ECONOMICS PORTAL</h3>
+            <p class="portal-scope">This platform is designed exclusively for Economics students of Harambee University to prepare for national exit examinations.</p>
+            
+            <div class="gate-form-group">
+                <input type="text" id="student-name" placeholder="Student Full Name" autocomplete="off">
+                <input type="password" id="portal-password" placeholder="Access Code">
+            </div>
+            
+            <button id="unlock-btn">ENTER EXAMINATION HALL</button>
+            
+            <p id="error-msg">ACCESS DENIED: Invalid Name or Code. Try again.</p>
+            <p class="gate-developer">System Developed by Yilak Yohannes</p>
+        </div>
+    </div>
+
+    <div id="app-container" style="display: none;">
+        <header>
+            <div class="header-main">
+                <h1>Economics Exit Examination</h1>
+                <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; margin-top: 0.5rem;">
+                    <p id="student-welcome-badge" class="welcome-text">Examinee: Processing...</p>
+                    <p id="exam-countdown-timer" class="welcome-text" style="color: #eab308; font-family: monospace; font-size: 1.4rem;">Time Remaining: 03:00:00</p>
+                </div>
+                <p class="inst-text" style="margin-top: 0.8rem;">Scroll through the paper, answer all items, and click 'Finish Exam' at the bottom to calculate metrics.</p>
+            </div>
+            <div class="tracker-bar" id="sticky-tracker" style="display: none;">
+                <span id="score-tracker">Score: Pending Submission</span>
+            </div>
+        </header>
+
+        <main>
+            <div id="result-dashboard" class="card result-card" style="display: none;">
+                <h2>Examination Sheet Processed</h2>
+                <p>Your performance breakdown has been recorded. Review your sheet below to audit incorrect entries.</p>
+                
+                <div id="category-analytics-box" style="text-align: left; background: #0f172a; padding: 1.5rem; border-radius: 0.5rem; margin: 1.5rem auto; border: 1px solid #334155; max-width: 600px; color: #cbd5e1; font-size: 1rem; line-height: 1.6;">
+                </div>
+
+                <div class="score-display">
+                    <span id="final-percentage">0%</span>
+                    <p id="final-raw-score">0 / 100 Correct Answers</p>
+                </div>
+                <button id="restart-btn" class="action-btn">Generate New 100-Question Exam</button>
+            </div>
+
+            <div id="scrollable-exam-sheet"></div>
+
+            <div id="exam-actions-anchor" class="action-anchor">
+                <button id="finish-exam-btn" class="finish-btn">FINISH EXAM AND SUBMIT SHEET</button>
+            </div>
+        </main>
+
+        <footer>
+            <p>National Exit Exam Simulation Engine • Continuous Scroll Version Active</p>
+            <p class="developer-credit">Developed by Yilak Yohannes</p>
+        </footer>
+    </div>
+
+    <script src="questions.js"></script>
+</body>
+</html>

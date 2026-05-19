@@ -1,0 +1,324 @@
+/* Core Base Settings */
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #0f172a; 
+    color: #ffffff;
+    font-family: system-ui, -apple-system, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Yellow, Red, White Retro Sign-In Gate */
+#password-gate {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(15, 23, 42, 0.98);
+    z-index: 9999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.gate-container {
+    background: #1e293b;
+    padding: 3rem 2.5rem;
+    border-radius: 0.75rem;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.6);
+    text-align: center;
+    max-width: 460px;
+    width: 90%;
+    border: 2px solid #eab308; /* Vivid Yellow Border */
+}
+
+.gate-container h2 {
+    margin: 0;
+    font-size: 1.4rem;
+    color: #ffffff;
+    letter-spacing: 0.05rem;
+}
+
+.gate-container h3 {
+    margin: 0.2rem 0 1rem 0;
+    font-size: 1.9rem;
+    color: #eab308; /* Yellow Accent Title */
+    letter-spacing: 0.1rem;
+}
+
+.portal-scope {
+    color: #cbd5e1;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    margin-bottom: 2rem;
+    border-bottom: 1px solid #334155;
+    padding-bottom: 1rem;
+}
+
+.gate-form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.gate-container input[type="text"],
+.gate-container input[type="password"] {
+    width: 100%;
+    padding: 0.85rem;
+    border-radius: 0.35rem;
+    border: 2px solid #cbd5e1;
+    background: #ffffff; /* Clean White Input Background */
+    color: #0f172a; 
+    font-size: 1.1rem;
+    font-weight: 600;
+    box-sizing: border-box;
+    outline: none;
+    text-align: center;
+}
+
+.gate-container input:focus {
+    border-color: #eab308;
+}
+
+.gate-container button {
+    width: 100%;
+    padding: 1rem;
+    border-radius: 0.35rem;
+    border: none;
+    background: #eab308; /* Retro Yellow Action Button */
+    color: #0f172a;
+    font-size: 1.1rem;
+    font-weight: 800;
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 0.05rem;
+    transition: background-color 0.15s;
+}
+
+.gate-container button:hover {
+    background: #ca8a04;
+}
+
+#error-msg {
+    color: #ef4444; /* Alert Red Error Text */
+    font-weight: bold;
+    font-size: 0.9rem;
+    margin-top: 1.5rem;
+    display: none;
+    background: rgba(239, 68, 68, 0.1);
+    padding: 0.6rem;
+    border-radius: 0.25rem;
+    border: 1px solid #ef4444;
+}
+
+.gate-developer {
+    color: #eab308;
+    font-size: 0.85rem;
+    font-weight: bold;
+    margin-top: 2rem;
+    margin-bottom: 0;
+    letter-spacing: 0.05rem;
+    text-transform: uppercase;
+}
+
+/* Exam Content Layout workspace */
+#app-container {
+    width: 90%;
+    max-width: 850px;
+    margin: 2rem auto;
+}
+
+header {
+    border-bottom: 2px solid #eab308;
+    padding-bottom: 1.5rem;
+    margin-bottom: 2.5rem;
+}
+
+header h1 {
+    font-size: 2rem;
+    margin: 0;
+    color: #eab308;
+}
+
+.welcome-text {
+    margin: 0.4rem 0 0 0;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #f8fafc;
+}
+
+.inst-text {
+    color: #94a3b8;
+    margin: 0.5rem 0 0 0;
+    font-size: 0.95rem;
+}
+
+/* Sticky Top Tracker Layout */
+.tracker-bar {
+    position: fixed;
+    top: 1rem;
+    right: 5%;
+    font-weight: bold;
+    background: #1e293b;
+    padding: 0.75rem 1.5rem;
+    border-radius: 0.5rem;
+    border: 2px solid #eab308;
+    color: #eab308;
+    z-index: 1000;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.5);
+}
+
+/* Exam Card Containers */
+.exam-item-card {
+    background: #1e293b;
+    border-radius: 0.75rem;
+    padding: 2.5rem;
+    border: 1px solid #334155;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.2);
+    margin-bottom: 2.5rem;
+}
+
+.question-headline {
+    font-size: 1.25rem;
+    font-weight: 600;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+    color: #f8fafc;
+}
+
+.q-num {
+    color: #eab308;
+    margin-right: 0.5rem;
+}
+
+.scroll-options-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+}
+
+.scroll-opt-btn {
+    background: #0f172a;
+    color: #cbd5e1;
+    border: 1px solid #475569;
+    padding: 1rem 1.5rem;
+    border-radius: 0.35rem;
+    text-align: left;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.15s, border-color 0.15s;
+    width: 100%;
+}
+
+.scroll-opt-btn:hover {
+    background: #334155;
+    border-color: #94a3b8;
+}
+
+/* Selection Highlight State */
+.scroll-opt-btn.selected {
+    background: #3b82f6; 
+    border-color: #60a5fa;
+    color: #ffffff;
+    font-weight: 600;
+}
+
+/* Post-Submission Inline Colors */
+.scroll-opt-btn.correct-reveal {
+    background: #10b981 !important; /* Green */
+    border-color: #10b981 !important;
+    color: #ffffff !important;
+    font-weight: bold;
+}
+
+.scroll-opt-btn.wrong-reveal {
+    background: #ef4444 !important; /* Red */
+    border-color: #ef4444 !important;
+    color: #ffffff !important;
+}
+
+/* Execution anchor controls */
+.action-anchor {
+    text-align: center;
+    margin: 4rem 0;
+}
+
+.finish-btn {
+    background: #eab308;
+    color: #0f172a;
+    border: none;
+    padding: 1.2rem 3.5rem;
+    border-radius: 0.5rem;
+    font-size: 1.25rem;
+    font-weight: 900;
+    cursor: pointer;
+    letter-spacing: 0.05rem;
+    box-shadow: 0 10px 15px -3px rgba(234, 179, 8, 0.3);
+}
+
+.finish-btn:hover {
+    background: #ca8a04;
+}
+
+/* Result Dashboard Panel layout */
+.result-card {
+    border: 2px solid #eab308;
+    background: #1e293b;
+    padding: 2.5rem;
+    border-radius: 0.75rem;
+    margin-bottom: 3rem;
+    text-align: center;
+}
+
+.score-display {
+    background: #0f172a;
+    padding: 2rem;
+    border-radius: 0.5rem;
+    margin: 1.5rem auto;
+    max-width: 350px;
+    border: 1px solid #334155;
+}
+
+#final-percentage {
+    font-size: 4.5rem;
+    font-weight: 900;
+    color: #eab308;
+    display: block;
+}
+
+#final-raw-score {
+    font-size: 1.25rem;
+    color: #cbd5e1;
+    margin-top: 0.5rem;
+    margin-bottom: 0;
+}
+
+.action-btn {
+    background: #eab308;
+    color: #0f172a;
+    border: none;
+    padding: 0.85rem 2rem;
+    border-radius: 0.35rem;
+    font-size: 1.05rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+footer {
+    text-align: center;
+    color: #475569;
+    font-size: 0.85rem;
+    margin-top: 5rem;
+    border-top: 1px solid #1e293b;
+    padding-top: 2rem;
+}
+
+.developer-credit {
+    color: #eab308;
+    font-weight: bold;
+    font-size: 0.95rem;
+    margin-top: 0.5rem;
+}
